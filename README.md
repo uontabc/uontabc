@@ -21,7 +21,7 @@
 | **Shell & CLI** | Zsh · Starship · Yazi · Zellij · `nh` · `direnv` · `nix-index` + `comma` |
 | **Editors** | Neovim (`nixvim`, `github_light_default`, `image.nvim`) · VS Code (`GitHub Light Default`) |
 | **Theme & IME** | GitHub Light Default (`#0969da`) · `adw-gtk3` · `Tela-light` · Fcitx5 + Rime 万象 |
-| **Browsers** | Zen Browser Beta · [Bay Browser](https://github.com/uontabc/bay-browser.nix) |
+| **Browsers** | Zen Browser · [Bay Browser](https://github.com/uontabc/bay-browser.nix) |
 | **Storage & Security** | Disko + Btrfs 无状态根 (`preservation` + `btrbk`) · `vaultix` (YubiKey) · Lanzaboote |
 
 ## Projects
