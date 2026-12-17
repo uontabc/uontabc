@@ -38,9 +38,9 @@
 <!-- RECENT-ACTIVITY:START -->
 | Repository | Latest Commit | Date |
 | --- | --- | --- |
+| [`uontabc/RKDevelopTool-GUI.nix`](https://github.com/uontabc/RKDevelopTool-GUI.nix) | [`7158b00`](https://github.com/uontabc/RKDevelopTool-GUI.nix/commit/7158b00bf53910bed301f88992014222846e877b) chore: update flake.lock (2026-12-17) | 2026-12-17 |
+| [`uontabc/bay-browser.nix`](https://github.com/uontabc/bay-browser.nix) | [`c4705f6`](https://github.com/uontabc/bay-browser.nix/commit/c4705f6cd5a798d7c546daf7c58d6a7b2cf056ea) chore: update bay-browser (1.0.1) and flake.lock (2026-12-17) | 2026-12-17 |
 | [`uontabc/nixos-config`](https://github.com/uontabc/nixos-config) | [`0289aef`](https://github.com/uontabc/nixos-config/commit/0289aef5f956b345949e3fa466a853bbb08498d6) theme: switch palette and editors to GitHub Light Default | 2026-12-16 |
-| [`uontabc/bay-browser.nix`](https://github.com/uontabc/bay-browser.nix) | [`d19d29a`](https://github.com/uontabc/bay-browser.nix/commit/d19d29a6dd40b15ccd349ff19a56fb4870670815) chore: update bay-browser (1.0.1) and flake.lock (2026-12-16) | 2026-12-16 |
-| [`uontabc/RKDevelopTool-GUI.nix`](https://github.com/uontabc/RKDevelopTool-GUI.nix) | [`3a71e23`](https://github.com/uontabc/RKDevelopTool-GUI.nix/commit/3a71e23055ef5ef0054106f5c5cf9138b12818d6) chore: update flake.lock (2026-12-15) | 2026-12-15 |
 | [`uontabc/wallpapers`](https://github.com/uontabc/wallpapers) | [`7ac040a`](https://github.com/uontabc/wallpapers/commit/7ac040a45feb1643db983ad2b43f5b857fcd7c92) wallpapers push | 2026-11-13 |
 | [`uontabc/iStoreOS-RK3399`](https://github.com/uontabc/iStoreOS-RK3399) | [`136e226`](https://github.com/uontabc/iStoreOS-RK3399/commit/136e2266bdc9809d68a9dfd6813d545a20cda540) Merge pull request #1 from uontabc/fix/release-contents-write-20260927 | 2026-09-26 |
 <!-- RECENT-ACTIVITY:END -->
