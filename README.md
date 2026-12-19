@@ -38,9 +38,9 @@
 <!-- RECENT-ACTIVITY:START -->
 | Repository | Latest Commit | Date |
 | --- | --- | --- |
-| [`uontabc/nixos-config`](https://github.com/uontabc/nixos-config) | [`ae18330`](https://github.com/uontabc/nixos-config/commit/ae1833070508a875a81d0ec273c6bc316293d3b1) chore: update flake.lock (2026-12-19) | 2026-12-18 |
+| [`uontabc/nixos-config`](https://github.com/uontabc/nixos-config) | [`5d0f298`](https://github.com/uontabc/nixos-config/commit/5d0f298c4cca46b34925a30ec2eab30a17ade8a4) chore: update flake.lock (2026-12-20) | 2026-12-19 |
+| [`uontabc/bay-browser.nix`](https://github.com/uontabc/bay-browser.nix) | [`bfc28f4`](https://github.com/uontabc/bay-browser.nix/commit/bfc28f45ada9e7ca6e06517c0365f4bf79c3d992) chore: update bay-browser (1.1.2) and flake.lock (2026-12-20) | 2026-12-19 |
 | [`uontabc/RKDevelopTool-GUI.nix`](https://github.com/uontabc/RKDevelopTool-GUI.nix) | [`2f53d9a`](https://github.com/uontabc/RKDevelopTool-GUI.nix/commit/2f53d9af596927c9ff7463e3b6b13b82c19d4427) chore: update flake.lock (2026-12-18) | 2026-12-17 |
-| [`uontabc/bay-browser.nix`](https://github.com/uontabc/bay-browser.nix) | [`da3df03`](https://github.com/uontabc/bay-browser.nix/commit/da3df038eacad478321b1aeab05e0c9003f3fca5) ci: pin latest 2 Cachix revisions and limit flake.lock updates to rel... | 2026-12-17 |
 | [`uontabc/wallpapers`](https://github.com/uontabc/wallpapers) | [`7ac040a`](https://github.com/uontabc/wallpapers/commit/7ac040a45feb1643db983ad2b43f5b857fcd7c92) wallpapers push | 2026-11-13 |
 | [`uontabc/iStoreOS-RK3399`](https://github.com/uontabc/iStoreOS-RK3399) | [`136e226`](https://github.com/uontabc/iStoreOS-RK3399/commit/136e2266bdc9809d68a9dfd6813d545a20cda540) Merge pull request #1 from uontabc/fix/release-contents-write-20260927 | 2026-09-26 |
 <!-- RECENT-ACTIVITY:END -->
