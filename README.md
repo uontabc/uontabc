@@ -30,7 +30,6 @@
 | --- | --- |
 | **[`uontabc/nixos-config`](https://github.com/uontabc/nixos-config)** | 双主机 NixOS Flake 配置（`studio` Niri + Btrfs Impermanence + Vaultix / `core` NixOS-WSL），每日 CI 自动更新 |
 | **[`uontabc/bay-browser.nix`](https://github.com/uontabc/bay-browser.nix)** | Bay Browser 独立 Nix Flake，每日自动追踪上游 Linux 发行版并缓存至 `uontabc.cachix.org` |
-| **[`uontabc/RKDevelopTool-GUI.nix`](https://github.com/uontabc/RKDevelopTool-GUI.nix)** | Rockchip 瑞芯微烧录工具 GUI 的 Nix Flake 打包、冒烟测试与 Cachix 自动构建 |
 | **[`uontabc/wallpapers`](https://github.com/uontabc/wallpapers)** | 桌面壁纸合集 |
 
 ## Recent Activity
@@ -40,7 +39,6 @@
 | --- | --- | --- |
 | [`uontabc/nixos-config`](https://github.com/uontabc/nixos-config) | [`5d0f298`](https://github.com/uontabc/nixos-config/commit/5d0f298c4cca46b34925a30ec2eab30a17ade8a4) chore: update flake.lock (2026-12-20) | 2026-12-19 |
 | [`uontabc/bay-browser.nix`](https://github.com/uontabc/bay-browser.nix) | [`bfc28f4`](https://github.com/uontabc/bay-browser.nix/commit/bfc28f45ada9e7ca6e06517c0365f4bf79c3d992) chore: update bay-browser (1.1.2) and flake.lock (2026-12-20) | 2026-12-19 |
-| [`uontabc/RKDevelopTool-GUI.nix`](https://github.com/uontabc/RKDevelopTool-GUI.nix) | [`2f53d9a`](https://github.com/uontabc/RKDevelopTool-GUI.nix/commit/2f53d9af596927c9ff7463e3b6b13b82c19d4427) chore: update flake.lock (2026-12-18) | 2026-12-17 |
 | [`uontabc/wallpapers`](https://github.com/uontabc/wallpapers) | [`7ac040a`](https://github.com/uontabc/wallpapers/commit/7ac040a45feb1643db983ad2b43f5b857fcd7c92) wallpapers push | 2026-11-13 |
 | [`uontabc/iStoreOS-RK3399`](https://github.com/uontabc/iStoreOS-RK3399) | [`136e226`](https://github.com/uontabc/iStoreOS-RK3399/commit/136e2266bdc9809d68a9dfd6813d545a20cda540) Merge pull request #1 from uontabc/fix/release-contents-write-20260927 | 2026-09-26 |
 <!-- RECENT-ACTIVITY:END -->
