@@ -37,8 +37,8 @@
 <!-- RECENT-ACTIVITY:START -->
 | Repository | Latest Commit | Date |
 | --- | --- | --- |
-| [`uontabc/nixos-config`](https://github.com/uontabc/nixos-config) | [`a0e2f28`](https://github.com/uontabc/nixos-config/commit/a0e2f28500dd3cc4738bbab4b9a60b0fd1d04952) chore: drop local templates and fix nixfmt formatting | 2026-12-24 |
-| [`uontabc/bay-browser.nix`](https://github.com/uontabc/bay-browser.nix) | [`b2f6c49`](https://github.com/uontabc/bay-browser.nix/commit/b2f6c495b4a2f738a0ce52f620b1c55a9ec5fe3e) chore: update bay-browser (1.1.3) and flake.lock (2026-12-22) | 2026-12-22 |
+| [`uontabc/nixos-config`](https://github.com/uontabc/nixos-config) | [`17cb04a`](https://github.com/uontabc/nixos-config/commit/17cb04a7f15459ef4a2e59a2784166f046d88019) chore(ci,docs): lock mandara/agy-fast, enforce strict CI lint checks,... | 2026-12-25 |
+| [`uontabc/bay-browser.nix`](https://github.com/uontabc/bay-browser.nix) | [`51903a8`](https://github.com/uontabc/bay-browser.nix/commit/51903a8a5951b7441d4b44a90a3c66f1a90300b2) feat(package): set CHROME_DESKTOP and expose commandLineArgs | 2026-12-25 |
 | [`uontabc/wallpapers`](https://github.com/uontabc/wallpapers) | [`7ac040a`](https://github.com/uontabc/wallpapers/commit/7ac040a45feb1643db983ad2b43f5b857fcd7c92) wallpapers push | 2026-11-13 |
 | [`uontabc/iStoreOS-RK3399`](https://github.com/uontabc/iStoreOS-RK3399) | [`136e226`](https://github.com/uontabc/iStoreOS-RK3399/commit/136e2266bdc9809d68a9dfd6813d545a20cda540) Merge pull request #1 from uontabc/fix/release-contents-write-20260927 | 2026-09-26 |
 <!-- RECENT-ACTIVITY:END -->
