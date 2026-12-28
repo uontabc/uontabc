@@ -37,8 +37,8 @@
 <!-- RECENT-ACTIVITY:START -->
 | Repository | Latest Commit | Date |
 | --- | --- | --- |
-| [`uontabc/nixos-config`](https://github.com/uontabc/nixos-config) | [`b17bf60`](https://github.com/uontabc/nixos-config/commit/b17bf600c41663fb835eecb822e8891159b452a7) feat(fcitx5): switch to rime-ice dictionary and SimonQvQ/fcitx5-rime-... | 2026-12-27 |
-| [`uontabc/bay-browser.nix`](https://github.com/uontabc/bay-browser.nix) | [`12842aa`](https://github.com/uontabc/bay-browser.nix/commit/12842aa925da059cc7d92cd4c63123de04cdab27) fix(package): use makeShellWrapper so --run exports NixOS Vulkan ICD ... | 2026-12-26 |
+| [`uontabc/bay-browser.nix`](https://github.com/uontabc/bay-browser.nix) | [`19f77ac`](https://github.com/uontabc/bay-browser.nix/commit/19f77acb87069f0a4c3a4fc557e0aca64c1e735c) chore: update bay-browser (1.2.1) and flake.lock (2026-12-28) | 2026-12-27 |
+| [`uontabc/nixos-config`](https://github.com/uontabc/nixos-config) | [`00993cb`](https://github.com/uontabc/nixos-config/commit/00993cb563b65903c58d33b1acc5dd949718f0a3) update | 2026-12-27 |
 | [`uontabc/wallpapers`](https://github.com/uontabc/wallpapers) | [`7ac040a`](https://github.com/uontabc/wallpapers/commit/7ac040a45feb1643db983ad2b43f5b857fcd7c92) wallpapers push | 2026-11-13 |
 | [`uontabc/iStoreOS-RK3399`](https://github.com/uontabc/iStoreOS-RK3399) | [`136e226`](https://github.com/uontabc/iStoreOS-RK3399/commit/136e2266bdc9809d68a9dfd6813d545a20cda540) Merge pull request #1 from uontabc/fix/release-contents-write-20260927 | 2026-09-26 |
 <!-- RECENT-ACTIVITY:END -->
