@@ -21,15 +21,14 @@
 | **Shell & CLI** | Zsh · Starship · Yazi · Zellij · `nh` · `direnv` · `nix-index` + `comma` |
 | **Editors** | Neovim (`nixvim`, `github_light_default`, `image.nvim`) · VS Code (`GitHub Light Default`) |
 | **Theme & IME** | GitHub Light Default (`#0969da`) · `adw-gtk3` · `Tela-light` · Fcitx5 + Rime 万象 |
-| **Browsers** | Zen Browser · [Bay Browser](https://github.com/uontabc/bay-browser.nix) |
+| **Browsers** | Zen Browser |
 | **Storage & Security** | Disko + Btrfs 无状态根 (`preservation` + `btrbk`) · `vaultix` (YubiKey) · Lanzaboote |
 
 ## Projects
 
 | Repository | Description |
 | --- | --- |
-| **[`uontabc/nixos-config`](https://github.com/uontabc/nixos-config)** | 双主机 NixOS Flake 配置（`studio` Niri + Btrfs Impermanence + Vaultix / `core` NixOS-WSL），每日 CI 自动更新 |
-| **[`uontabc/bay-browser.nix`](https://github.com/uontabc/bay-browser.nix)** | Bay Browser 独立 Nix Flake，每日自动追踪上游 Linux 发行版并缓存至 `uontabc.cachix.org` |
+| **[`uontabc/nixos-config`](https://github.com/uontabc/nixos-config)** | 双主机 NixOS Flake 配置（`studio` Niri + Btrfs Impermanence + Vaultix / `core` NixOS-WSL） |
 | **[`uontabc/wallpapers`](https://github.com/uontabc/wallpapers)** | 桌面壁纸合集 |
 
 ## Recent Activity
@@ -37,7 +36,6 @@
 <!-- RECENT-ACTIVITY:START -->
 | Repository | Latest Commit | Date |
 | --- | --- | --- |
-| [`uontabc/bay-browser.nix`](https://github.com/uontabc/bay-browser.nix) | [`19f77ac`](https://github.com/uontabc/bay-browser.nix/commit/19f77acb87069f0a4c3a4fc557e0aca64c1e735c) chore: update bay-browser (1.2.1) and flake.lock (2026-12-28) | 2026-12-27 |
 | [`uontabc/nixos-config`](https://github.com/uontabc/nixos-config) | [`00993cb`](https://github.com/uontabc/nixos-config/commit/00993cb563b65903c58d33b1acc5dd949718f0a3) update | 2026-12-27 |
 | [`uontabc/wallpapers`](https://github.com/uontabc/wallpapers) | [`7ac040a`](https://github.com/uontabc/wallpapers/commit/7ac040a45feb1643db983ad2b43f5b857fcd7c92) wallpapers push | 2026-11-13 |
 | [`uontabc/iStoreOS-RK3399`](https://github.com/uontabc/iStoreOS-RK3399) | [`136e226`](https://github.com/uontabc/iStoreOS-RK3399/commit/136e2266bdc9809d68a9dfd6813d545a20cda540) Merge pull request #1 from uontabc/fix/release-contents-write-20260927 | 2026-09-26 |
