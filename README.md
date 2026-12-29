@@ -5,30 +5,30 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/uontabc/nixos-config"><img src="https://img.shields.io/badge/NixOS-nixos--unstable-0969da?style=flat-square&logo=nixos&logoColor=white" alt="NixOS" /></a>
-  <img src="https://img.shields.io/badge/Wayland-Niri-24292f?style=flat-square&logo=wayland&logoColor=white" alt="Niri" />
-  <img src="https://img.shields.io/badge/Editor-Nixvim%20%2F%20VS%20Code-0969da?style=flat-square&logo=neovim&logoColor=white" alt="Neovim & VS Code" />
-  <img src="https://img.shields.io/badge/Lang-Nix%20%C2%B7%20Rust%20%C2%B7%20C%2FC%2B%2B-24292f?style=flat-square&logo=rust&logoColor=white" alt="Nix, Rust, C/C++" />
-  <a href="https://uontabc.cachix.org"><img src="https://img.shields.io/badge/Cachix-uontabc-0969da?style=flat-square&logo=nixos&logoColor=white" alt="Cachix" /></a>
+  <a href="https://github.com/uontabc/nixos-config"><img src="https://img.shields.io/badge/NixOS-nixos--unstable-5e81ac?style=flat-square&logo=nixos&logoColor=white" alt="NixOS" /></a>
+  <img src="https://img.shields.io/badge/Wayland-Niri%20%2B%20Mandara-2e3440?style=flat-square&logo=wayland&logoColor=88c0d0" alt="Niri + Mandara" />
+  <img src="https://img.shields.io/badge/Editor-Nixvim%20%2F%20VS%20Code-5e81ac?style=flat-square&logo=neovim&logoColor=white" alt="Neovim & VS Code" />
+  <img src="https://img.shields.io/badge/Lang-Nix%20%C2%B7%20Rust%20%C2%B7%20C%2FC%2B%2B-2e3440?style=flat-square&logo=rust&logoColor=eceff4" alt="Nix, Rust, C/C++" />
+  <a href="https://uontabc.cachix.org"><img src="https://img.shields.io/badge/Cachix-uontabc-5e81ac?style=flat-square&logo=nixos&logoColor=white" alt="Cachix" /></a>
 </p>
 
 ## System & Environment
 
 | Layer | Setup |
 | --- | --- |
-| **OS & Nix** | [NixOS](https://github.com/uontabc/nixos-config) (`nixos-unstable`, Lix) — `studio` 物理机桌面 & `core` NixOS-WSL |
-| **Desktop** | Niri (Wayland) · Ashell · Fuzzel · Ghostty · Swaylock · Kanshi |
-| **Shell & CLI** | Zsh · Starship · Yazi · Zellij · `nh` · `direnv` · `nix-index` + `comma` |
-| **Editors** | Neovim (`nixvim`, `github_light_default`, `image.nvim`) · VS Code (`GitHub Light Default`) |
-| **Theme & IME** | GitHub Light Default (`#0969da`) · `adw-gtk3` · `Tela-light` · Fcitx5 + Rime 万象 |
-| **Browsers** | Zen Browser |
-| **Storage & Security** | Disko + Btrfs 无状态根 (`preservation` + `btrbk`) · `vaultix` (YubiKey) · Lanzaboote |
+| **OS & Nix** | [NixOS](https://github.com/uontabc/nixos-config) (`nixos-unstable`, Determinate Nix) — `cocoa` |
+| **Desktop** | Niri (Wayland) · Mandara Shell · Ghostty |
+| **Shell & CLI** | Nushell · Starship · Atuin · Zoxide · Carapace · Yazi · `nh` · `direnv` · `comma` |
+| **Editors** | Neovim (`nixvim`, `onenord`, `snacks.nvim`) · VS Code (`Nord` / `Nord Light`) |
+| **Theme & Fonts** | Nord (`#88c0d0`, dark/light live toggle) · `IosevkaTerm Nerd Font` + `Source Han Mono SC` |
+| **IME & Browser** | Fcitx5 + Rime 雾凇拼音 (`rime-ice`) · Zen Browser |
+| **Storage & Security** | Disko + LUKS2/TPM2 · Btrfs 无状态根 (`preservation` + `btrbk`) · Limine Secure Boot · `vaultix` |
 
 ## Projects
 
 | Repository | Description |
 | --- | --- |
-| **[`uontabc/nixos-config`](https://github.com/uontabc/nixos-config)** | 双主机 NixOS Flake 配置（`studio` Niri + Btrfs Impermanence + Vaultix / `core` NixOS-WSL） |
+| **[`uontabc/nixos-config`](https://github.com/uontabc/nixos-config)** | `cocoa` NixOS Flake 配置（Niri + Mandara Shell · Btrfs 无状态根 · LUKS2/TPM2 · Limine Secure Boot） |
 | **[`uontabc/wallpapers`](https://github.com/uontabc/wallpapers)** | 桌面壁纸合集 |
 
 ## Recent Activity
@@ -46,16 +46,16 @@
 <p align="center">
   <a href="https://github.com/uontabc">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=uontabc&show_icons=true&hide_rank=true&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3&bg_color=0d1117&border_color=30363d&border_radius=10" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=uontabc&show_icons=true&hide_rank=true&title_color=0969da&icon_color=0969da&text_color=1f2328&bg_color=ffffff&border_color=d0d7de&border_radius=10" />
-      <img alt="uontabc GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=uontabc&show_icons=true&hide_rank=true&title_color=0969da&icon_color=0969da&text_color=1f2328&bg_color=ffffff&border_color=d0d7de&border_radius=10" height="168" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=uontabc&show_icons=true&hide_rank=true&title_color=88c0d0&icon_color=88c0d0&text_color=eceff4&bg_color=2e3440&border_color=434c5e&border_radius=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=uontabc&show_icons=true&hide_rank=true&title_color=5e81ac&icon_color=5e81ac&text_color=2e3440&bg_color=ffffff&border_color=d8dee9&border_radius=10" />
+      <img alt="uontabc GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=uontabc&show_icons=true&hide_rank=true&title_color=5e81ac&icon_color=5e81ac&text_color=2e3440&bg_color=ffffff&border_color=d8dee9&border_radius=10" height="168" />
     </picture>
   </a>
   <a href="https://github.com/uontabc">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=uontabc&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&border_radius=10" />
-      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=uontabc&background=ffffff&border=d0d7de&stroke=d0d7de&ring=0969da&fire=0969da&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=0969da&sideLabels=57606a&dates=656d76&border_radius=10" />
-      <img alt="uontabc GitHub Streak" src="https://streak-stats.demolab.com/?user=uontabc&background=ffffff&border=d0d7de&stroke=d0d7de&ring=0969da&fire=0969da&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=0969da&sideLabels=57606a&dates=656d76&border_radius=10" height="168" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=uontabc&background=2e3440&border=434c5e&stroke=434c5e&ring=88c0d0&fire=88c0d0&currStreakNum=eceff4&sideNums=eceff4&currStreakLabel=88c0d0&sideLabels=d8dee9&dates=d8dee9&border_radius=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=uontabc&background=ffffff&border=d8dee9&stroke=d8dee9&ring=5e81ac&fire=5e81ac&currStreakNum=2e3440&sideNums=2e3440&currStreakLabel=5e81ac&sideLabels=4c566a&dates=4c566a&border_radius=10" />
+      <img alt="uontabc GitHub Streak" src="https://streak-stats.demolab.com/?user=uontabc&background=ffffff&border=d8dee9&stroke=d8dee9&ring=5e81ac&fire=5e81ac&currStreakNum=2e3440&sideNums=2e3440&currStreakLabel=5e81ac&sideLabels=4c566a&dates=4c566a&border_radius=10" height="168" />
     </picture>
   </a>
 </p>
