@@ -9,7 +9,6 @@
   <img src="https://img.shields.io/badge/Wayland-Niri%20%2B%20Mandara-2e3440?style=flat-square&logo=wayland&logoColor=88c0d0" alt="Niri + Mandara" />
   <img src="https://img.shields.io/badge/Editor-Nixvim%20%2F%20VS%20Code-5e81ac?style=flat-square&logo=neovim&logoColor=white" alt="Neovim & VS Code" />
   <img src="https://img.shields.io/badge/Lang-Nix%20%C2%B7%20Rust%20%C2%B7%20C%2FC%2B%2B-2e3440?style=flat-square&logo=rust&logoColor=eceff4" alt="Nix, Rust, C/C++" />
-  <a href="https://uontabc.cachix.org"><img src="https://img.shields.io/badge/Cachix-uontabc-5e81ac?style=flat-square&logo=nixos&logoColor=white" alt="Cachix" /></a>
 </p>
 
 ## System & Environment
