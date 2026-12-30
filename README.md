@@ -35,7 +35,7 @@
 <!-- RECENT-ACTIVITY:START -->
 | Repository | Latest Commit | Date |
 | --- | --- | --- |
-| [`uontabc/nixos-config`](https://github.com/uontabc/nixos-config) | [`b64eb15`](https://github.com/uontabc/nixos-config/commit/b64eb1543e6c08e79391831e9a788373bb3e0c38) chore: remove GitHub Actions workflows and CI references | 2026-12-28 |
+| [`uontabc/nixos-config`](https://github.com/uontabc/nixos-config) | [`ef44477`](https://github.com/uontabc/nixos-config/commit/ef44477ba6f782f990589e6594086ff73d12acd1) feat(fonts): switch CJK font to PingFang SF SC and sharpen LoDPI font... | 2026-12-29 |
 | [`uontabc/wallpapers`](https://github.com/uontabc/wallpapers) | [`7ac040a`](https://github.com/uontabc/wallpapers/commit/7ac040a45feb1643db983ad2b43f5b857fcd7c92) wallpapers push | 2026-11-13 |
 | [`uontabc/iStoreOS-RK3399`](https://github.com/uontabc/iStoreOS-RK3399) | [`136e226`](https://github.com/uontabc/iStoreOS-RK3399/commit/136e2266bdc9809d68a9dfd6813d545a20cda540) Merge pull request #1 from uontabc/fix/release-contents-write-20260927 | 2026-09-26 |
 <!-- RECENT-ACTIVITY:END -->
